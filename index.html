@@ -1,183 +1,82 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>StepWise — Support</title>
-<meta name="description" content="Support and contact for StepWise, a walking and step tracking app for iPhone.">
-<meta name="color-scheme" content="dark">
-<link rel="stylesheet" href="style.css">
+<title>StepWise: Step Counter</title>
+<meta name="description" content="StepWise is a step counter and walking tracker that tells you the best time to walk.">
+<link rel="icon" href="icon.png">
+<style>
+:root{--bg:#F7F9F6;--card:#fff;--ink:#17231D;--mut:#5f6b63;--lime:#A8E63B;--deep:#386B36;--line:#E5EAE4}
+@media (prefers-color-scheme:dark){:root{--bg:#0B1512;--card:#192A21;--ink:#F5F8F4;--mut:#A1B1A5;--lime:#B6EE55;--deep:#B6EE55;--line:#293A30}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,Segoe UI,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:32px 16px 64px}
+header{display:flex;align-items:center;gap:16px;margin-bottom:28px}
+header img{width:72px;height:72px;border-radius:17px}
+h1{font-size:30px;line-height:1.1;margin:0}h2{font-size:21px;margin:0 0 10px}h3{font-size:16px;margin:18px 0 4px}
+.tag{color:var(--mut);margin:4px 0 0}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+nav a{padding:8px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600;font-size:14px}
+section{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px;margin-bottom:16px}
+ul{padding-left:20px;margin:6px 0}li{margin:4px 0}
+.btn{display:inline-block;background:var(--lime);color:#17231D;font-weight:700;padding:12px 20px;border-radius:14px;text-decoration:none}
+.mut{color:var(--mut);font-size:14px}
+a{color:var(--deep)}
+</style>
 </head>
-<body>
-<div class="wrap">
+<body><div class="wrap">
+<header><img src="icon.png" alt="StepWise app icon"><div><h1>StepWise: Step Counter</h1><p class="tag">Move better. Every day.</p></div></header>
+<nav><a href="#about">About</a><a href="#privacy">Privacy Policy</a><a href="#contact">Support</a></nav>
 
-  <header>
-    <div class="mark" aria-hidden="true">🚶</div>
-    <h1>StepWise</h1>
-    <p class="tagline">Walk tracking, step goals, and a good time to walk.</p>
-    <nav>
-      <a href="index.html" aria-current="page">Support</a>
-      <a href="privacy.html">Privacy Policy</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
+<section id="about">
+<h2>About StepWise</h2>
+<p>StepWise is a step counter and walking tracker that also tells you when it's a good time to walk, based on your local forecast.</p>
+<ul>
+<li>Daily goal ring, hourly chart, week, month and year trends</li>
+<li>GPS walk tracking with Live Activity and optional voice updates</li>
+<li>Challenges, streaks with rest days, badges and virtual journeys</li>
+<li>Home Screen and Lock Screen widgets, Siri shortcuts</li>
+</ul>
+<p><a class="btn" href="https://apps.apple.com/app/id6803115984">Download on the App Store</a></p>
+</section>
 
-  <section class="card" id="contact">
-    <h2>Get in touch</h2>
-    <p>
-      Questions, bug reports, or feedback — email me directly. I read every
-      message and usually reply within 2–3 business days.
-    </p>
-    <a class="contact" href="mailto:asiftehreem76@gmail.com?subject=StepWise%20Support">
-      ✉️ asiftehreem76@gmail.com
-    </a>
-    <p class="meta">
-      To help me fix things faster, please include your iPhone model, your iOS
-      version, and what you were doing when the problem happened.
-    </p>
-  </section>
+<section id="privacy">
+<h2>Privacy Policy</h2>
+<p class="mut">Last updated: 12 December 2026</p>
+<p>StepWise is built to keep your data on your device. There is no account, no advertising and no analytics or tracking.</p>
 
-  <section class="card">
-    <h2>What StepWise does</h2>
-    <div class="rows">
-      <div class="row">
-        <div class="k">Daily step tracking</div>
-        <div class="v">Counts your steps for the day, including activity recorded by your iPhone or Apple Watch.</div>
-      </div>
-      <div class="row">
-        <div class="k">Walk sessions</div>
-        <div class="v">Start a walk to track duration, steps, distance and your route on a map.</div>
-      </div>
-      <div class="row">
-        <div class="k">Good Time to Walk</div>
-        <div class="v">Uses the local forecast to suggest the next comfortable daylight window for a walk.</div>
-      </div>
-      <div class="row">
-        <div class="k">History &amp; streaks</div>
-        <div class="v">A seven-day step chart, past walks, and goal streaks.</div>
-      </div>
-      <div class="row">
-        <div class="k">Apple Health</div>
-        <div class="v">Reads your step and distance data, and saves completed walks back as workouts.</div>
-      </div>
-      <div class="row">
-        <div class="k">Live Activity</div>
-        <div class="v">Shows your walk in progress on the Lock Screen and Dynamic Island.</div>
-      </div>
-    </div>
-  </section>
+<h3>Apple Health (HealthKit)</h3>
+<p>With your permission, StepWise reads steps, walking distance, active energy, exercise time and walking workouts from Apple Health to show your progress, and saves walks you complete (duration, distance and route) to Apple Health as workouts. Health data is processed on your iPhone only. It is never sent to us or to anyone else, never used for advertising or marketing, and never sold. You can change these permissions any time in the Health app.</p>
 
-  <section class="card">
-    <h2>Common questions</h2>
+<h3>Motion &amp; Fitness</h3>
+<p>Your iPhone's motion sensor is used on the device to count steps, distance and floors climbed.</p>
 
-    <details>
-      <summary>My step count looks wrong or seems too low</summary>
-      <p>
-        StepWise counts steps using your iPhone's motion sensor and merges in
-        anything Apple Health has recorded from other sources, such as an Apple
-        Watch. If the number looks low, check that Motion &amp; Fitness access is
-        enabled in <strong>Settings → Privacy &amp; Security → Motion &amp; Fitness</strong>,
-        and that StepWise has read access in the Health app.
-      </p>
-      <p>
-        Your iPhone only counts steps while you are carrying it. Steps taken
-        while the phone is on a desk or in a bag that does not move with you
-        will not be recorded.
-      </p>
-    </details>
+<h3>Location</h3>
+<p>While the app is open, your approximate location (rounded to about 1 km) is sent to <a href="https://open-meteo.com">Open-Meteo</a> to get the local weather forecast and air quality. Open-Meteo is a free weather service that does not require an account; we do not store this location. During a walk you start, precise location is used in the background to record your route, which is stored only on your iPhone and in Apple Health if you allow it.</p>
 
-    <details>
-      <summary>Steps from my Apple Watch are not showing</summary>
-      <p>
-        Open the Health app, go to <strong>Sharing → Apps → StepWise</strong>, and make
-        sure reading is allowed for Steps and Walking + Running Distance. Then
-        reopen StepWise — it re-syncs with Health each time it comes to the
-        foreground.
-      </p>
-    </details>
+<h3>Data stored on your device</h3>
+<p>Your profile (name, avatar, fitness level, goal, rest days), walk history, challenge and badge progress, and settings are stored locally on your iPhone and in its widgets. Deleting the app removes them.</p>
 
-    <details>
-      <summary>Distance shows a dash instead of a number</summary>
-      <p>
-        StepWise only displays distance it has actually measured. It will never
-        estimate distance from your step count, because that would put an
-        invented number into your health record. A dash means no measured
-        distance is available yet for that walk or day.
-      </p>
-    </details>
+<h3>Notifications</h3>
+<p>Reminders (best time to walk, goal reached, evening reminder) are scheduled on your device. You can turn them off in the app or in iOS Settings.</p>
 
-    <details>
-      <summary>Why does "Good Time to Walk" need my location?</summary>
-      <p>
-        It needs an approximate location to look up your local hourly forecast.
-        Only coordinates are sent, and only to the weather provider — see the
-        <a href="privacy.html">Privacy Policy</a> for exactly what leaves your device.
-      </p>
-      <p>
-        If the forecast is unavailable, the app says so rather than guessing.
-        Recommendations are always for a future daylight window, never a time
-        that has already passed.
-      </p>
-    </details>
+<h3>Sharing</h3>
+<p>Share cards are images created on your device and only leave it if you choose to share them.</p>
 
-    <details>
-      <summary>My route was not recorded during a walk</summary>
-      <p>
-        Route mapping needs location access. Check
-        <strong>Settings → StepWise → Location</strong> and choose "While Using the App".
-        Location is used for route tracking only while a walk is actually in
-        progress, and stops as soon as you finish.
-      </p>
-    </details>
+<h3>Children</h3>
+<p>StepWise does not knowingly collect personal information from children.</p>
 
-    <details>
-      <summary>A Live Activity is stuck on my Lock Screen</summary>
-      <p>
-        Long-press the Live Activity and dismiss it. StepWise also clears any
-        leftover activity automatically the next time you open the app.
-      </p>
-    </details>
+<h3>Changes and contact</h3>
+<p>If this policy changes, the date above will be updated. Questions: <a href="mailto:asiftehreem76@gmail.com?subject=StepWise%20Privacy">asiftehreem76@gmail.com</a></p>
+<p class="mut">StepWise is for general fitness and wellbeing and is not a medical device.</p>
+</section>
 
-    <details>
-      <summary>Does StepWise work without an internet connection?</summary>
-      <p>
-        Yes. Step counting, walks, route tracking, history and Health syncing
-        all work fully offline. Only the weather forecast needs a connection.
-      </p>
-    </details>
-
-    <details>
-      <summary>How do I delete my data?</summary>
-      <p>
-        Deleting the app removes everything StepWise stored on your device.
-        Workouts already written to Apple Health belong to Health, not to
-        StepWise — you can remove those in the Health app under
-        <strong>Browse → Activity → Workouts</strong>.
-      </p>
-    </details>
-  </section>
-
-  <section class="card">
-    <h2>Privacy at a glance</h2>
-    <div class="badges">
-      <span class="badge">No account required</span>
-      <span class="badge">No ads</span>
-      <span class="badge">No analytics or tracking</span>
-      <span class="badge">No data selling</span>
-      <span class="badge">Health data stays on device</span>
-    </div>
-    <p style="margin-top:16px">
-      Full details in the <a href="privacy.html">Privacy Policy</a>.
-    </p>
-  </section>
-
-  <footer>
-    <p>
-      StepWise · <a href="mailto:asiftehreem76@gmail.com">asiftehreem76@gmail.com</a><br>
-      <a href="privacy.html">Privacy Policy</a>
-    </p>
-  </footer>
-
-</div>
-</body>
-</html>
+<section id="contact">
+<h2>Support</h2>
+<p>Need help or have an idea? Email <a href="mailto:asiftehreem76@gmail.com?subject=StepWise%20Support">asiftehreem76@gmail.com</a> and we'll get back to you.</p>
+<h3>Steps look low?</h3>
+<p>Open the Health app → Sharing → Apps → StepWise and allow Steps, and check Settings → Privacy &amp; Security → Motion &amp; Fitness.</p>
+<h3>Adding a widget</h3>
+<p>Touch and hold your Home Screen or Lock Screen, tap Edit, then add StepWise.</p>
+</section>
+</div></body></html>
